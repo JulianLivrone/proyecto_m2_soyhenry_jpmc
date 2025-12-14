@@ -1,9 +1,0 @@
-Execute pip install for all these dependencies:
-- dotenv
-- langchain_groq
-- pandas
-- langchain_community
-- faiss-cpu
-- usntructured
-- sentence-transformers
-- pytest
